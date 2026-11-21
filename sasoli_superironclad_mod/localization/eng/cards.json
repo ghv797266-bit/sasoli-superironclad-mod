@@ -1,0 +1,31 @@
+{
+  "BLOOD_ATTACK.title": "Blood Blade",
+  "BLOOD_ATTACK.description": "Lose {HpLoss:diff()} HP. Deal {Damage:diff()} damage. Draw 1 card.",
+
+  "HATRED.title": "Spite",
+  "HATRED.description": "Deal {Damage:diff()} damage. For each time you lose HP this turn, this card gets one additional hit.",
+
+  "BLOOD_RITE.title": "Hemokinesis",
+  "BLOOD_RITE.description": "Lose {HpLoss:diff()} HP. Deal {Damage:diff()} damage {HitCount:diff()} times.",
+
+  "BLOOD_INFECTION.title": "Wound Infection",
+  "BLOOD_INFECTION.description": "Convert all [gold]Bleed[/gold] on all enemies into [gold]Poison[/gold]. Exhaust.",
+
+  "CRIMSON_CLOAK.title": "Crimson Mantle",
+  "CRIMSON_CLOAK.description": "At the start of your turn, lose 1 HP. Whenever you lose HP during your turn, gain {Block:diff()} Block.",
+
+  "BLOODBATH.title": "Inferno",
+  "BLOODBATH.description": "At the start of your turn, lose 1 HP. Whenever you lose HP during your turn, deal {Damage:diff()} damage to all enemies.",
+
+  "TEAR.title": "Rupture",
+  "TEAR.description": "Whenever you lose HP on your turn, gain {StrengthPower:diff()} Strength.",
+
+  "STYLE_BREAKTHROUGH.title": "Breakthrough",
+  "STYLE_BREAKTHROUGH.description": "Remove all Block from an enemy and deal {CalculatedDamage:diff()} damage. If at least {BlockThreshold:diff()} Block was removed, double the damage.",
+
+  "STYLE_FEEL_NO_PAIN.title": "Feel No Pain",
+  "STYLE_FEEL_NO_PAIN.description": "The first time you Exhaust a card each turn, gain {Block:diff()} Block.",
+
+  "ACTIONS_LIKE_TIDE.title": "Actions Like Tide",
+  "ACTIONS_LIKE_TIDE.description": "Gain {Energy:energyIcons()} and draw {Cards:diff()} cards. At the start of each of your next {Turns:diff()} turns, gain {Energy:energyIcons()} and draw {Cards:diff()} cards. Exhaust."
+}

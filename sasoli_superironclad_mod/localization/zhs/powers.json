@@ -1,0 +1,53 @@
+{
+  "BLOOD_PAY_POWER.title": "血酬",
+  "BLOOD_PAY_POWER.description": "在战斗结束时，获得[blue]30[/blue][gold]金币[/gold]。",
+  "BLOOD_PAY_POWER.smartDescription": "在战斗结束时，获得[blue]{Amount}[/blue][gold]金币[/gold]。",
+
+  "BLEEDING_BUFF.title": "流血",
+  "BLEEDING_BUFF.description": "当一名单位拥有该状态时，其每次受到攻击伤害后，移除一层该状态并受到2点伤害。",
+
+  "INJURY_BUFF.title": "重创",
+  "INJURY_BUFF.description": "无法获得格挡。在持有者回合结束时移除1层。",
+
+  "NECKBOUND_EXECUTION_POWER.title": "引颈就戮",
+  "NECKBOUND_EXECUTION_POWER.description": "本回合触发流血时，流血伤害翻倍。",
+
+  "CRIMSON_CLOAK_POWER.title": "绯红披风",
+  "CRIMSON_CLOAK_POWER.description": "你在自己回合内失去生命后，获得格挡。",
+
+  "BLOODBATH_POWER.title": "浴血",
+  "BLOODBATH_POWER.description": "你的回合开始时失去生命。你在自己回合内失去生命后，对全体敌人造成伤害。",
+
+  "FLESH_IS_WEAK_POWER.title": "血肉苦弱",
+  "FLESH_IS_WEAK_POWER.description": "敌人对你造成的伤害会转化为流血。此效果持续到你的下个回合开始。",
+
+  "BLOODHOUND_POWER.title": "寻血猎犬",
+  "BLOODHOUND_POWER.description": "拥有重创的敌人受到攻击伤害后，额外受到一次等量伤害。",
+
+  "KILLING_ATTAINMENT_POWER.title": "杀戮造诣",
+  "KILLING_ATTAINMENT_POWER.description": "使流血额外造成等同于此数值的生命损失。",
+
+  "PERSONAL_BLEED_DAMAGE_BONUS_POWER.title": "流血伤害加成",
+  "PERSONAL_BLEED_DAMAGE_BONUS_POWER.description": "提高你的流血伤害。",
+
+  "BLEED_DAMAGE_MULTIPLIER_POWER.title": "流血伤害倍率",
+  "BLEED_DAMAGE_MULTIPLIER_POWER.description": "使你的流血伤害乘以此倍率。回合结束时移除此效果。",
+
+  "DESPERATE_REPLAY_POWER.title": "搏命",
+  "DESPERATE_REPLAY_POWER.description": "本回合你的攻击牌重放一次。",
+
+  "FOR_MY_USE_POWER.title": "为我所用",
+  "FOR_MY_USE_POWER.description": "敌人被阻止获得格挡时，给予其等量流血。",
+
+  "ENDLESS_BLOOD_SEA_POWER.title": "无尽血海",
+  "ENDLESS_BLOOD_SEA_POWER.description": "若非爪牙敌人因流血死亡，此牌给予的流血层数在整局游戏中翻倍。",
+
+  "HEART_SEIZURE_POWER.title": "夺取心脏",
+  "HEART_SEIZURE_POWER.description": "生命值低于此数值时直接死亡。",
+
+  "STYLE_FEEL_NO_PAIN_POWER.title": "无惧疼痛",
+  "STYLE_FEEL_NO_PAIN_POWER.description": "每回合第一次消耗牌时，获得此数值的格挡。",
+
+  "ACTIONS_LIKE_TIDE_POWER.title": "动作如潮",
+  "ACTIONS_LIKE_TIDE_POWER.description": "在你接下来的{Amount:diff()}个回合开始时，各获得1点费用并抽2张牌。"
+}

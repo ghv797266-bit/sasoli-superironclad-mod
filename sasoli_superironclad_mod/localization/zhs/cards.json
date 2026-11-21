@@ -1,0 +1,103 @@
+{
+  "BLOOD_ATTACK.title": "血刃",
+  "BLOOD_ATTACK.description": "失去{HpLoss:diff()}点生命，造成{Damage:diff()}点伤害，抽1张牌。",
+
+  "HEALING.title": "包扎",
+  "HEALING.description": "恢复{Heal:diff()}点生命。消耗。",
+
+  "BLOOD_RAIN.title": "血雨",
+  "BLOOD_RAIN.description": "失去{HpLoss:diff()}点生命两次，对全体敌人造成{Damage:diff()}点伤害{HitCount:diff()}次。",
+
+  "SWIRL_BLOOD_ATTACK.title": "回旋血镰",
+  "SWIRL_BLOOD_ATTACK.description": "失去{HpLoss:diff()}点生命，造成{Damage:diff()}点伤害，抽2张牌。每回合首次打出时，此牌获得重放1。",
+
+  "KILLING_ATTAINMENT.title": "杀戮造诣",
+  "KILLING_ATTAINMENT.description": "触发[gold]流血[/gold]时，额外造成{KillingAttainmentPower:diff()}点生命损失。",
+
+  "BLOODY_GALE.title": "腥风",
+  "BLOODY_GALE.description": "造成{Damage:diff()}点伤害。每当你失去生命后，从弃牌堆将此牌移回手牌。",
+
+  "BLOOD_BITE.title": "噬咬",
+  "BLOOD_BITE.description": "造成{Damage:diff()}点伤害，恢复{Heal:diff()}点生命，给予{BleedingBuff:diff()}层[gold]流血[/gold]。",
+
+  "FLURRY.title": "乱舞",
+  "FLURRY.description": "造成{Damage:diff()}点伤害{HitCount:diff()}次。",
+
+  "ARTERY_BLOCK.title": "阻断动脉",
+  "ARTERY_BLOCK.description": "给予{InjuryBuff:diff()}层[gold]重创[/gold]，获得{Block:diff()}点格挡。",
+
+  "WIDEN_WOUND.title": "扩大伤口",
+  "WIDEN_WOUND.description": "给予{BleedingBuff:diff()}层[gold]流血[/gold]。",
+
+  "BLOOD_INFECTION.title": "伤口感染",
+  "BLOOD_INFECTION.description": "将场上所有敌人的[gold]流血[/gold]转换成[gold]中毒[/gold]。消耗。",
+
+  "HATRED.title": "怨恨",
+  "HATRED.description": "造成{Damage:diff()}点伤害。你本回合每失去过一次生命，此牌就多攻击一次。",
+
+  "BLOOD_RITE.title": "御血术",
+  "BLOOD_RITE.description": "失去{HpLoss:diff()}点生命，造成{Damage:diff()}点伤害{HitCount:diff()}次。",
+
+  "BLOOD_RIVER.title": "血蚀成河",
+  "BLOOD_RIVER.description": "失去{HpLoss:diff()}点生命，对全体敌人造成{Damage:diff()}点伤害，给予{WeakPower:diff()}层虚弱。",
+
+  "CUT_VEIN.title": "切开血管",
+  "CUT_VEIN.description": "造成{Damage:diff()}点伤害。若敌人有[gold]流血[/gold]，额外结算一次。",
+
+  "BLOODFALL.title": "血瀑大葬",
+  "BLOODFALL.description": "失去{HpLoss:diff()}点生命，造成{Damage:diff()}点伤害{HitCount:diff()}次。",
+
+  "BLOOD_FOR_BLOOD.title": "以血还血",
+  "BLOOD_FOR_BLOOD.description": "造成{Damage:diff()}点伤害{HitCount:diff()}次。本场战斗中每当你失去生命，此牌的耗能减少1。",
+
+  "SELL_BLOOD_BAG.title": "卖血袋",
+  "SELL_BLOOD_BAG.description": "失去{HpLoss:diff()}点生命。在战斗结束时，获得{Gold:diff()}金币。",
+
+  "DESPERATE.title": "鲜血淋漓",
+  "DESPERATE.description": "将一名敌人的[gold]流血[/gold]层数翻倍。",
+
+  "BLOOD_DEBT.title": "血债",
+  "BLOOD_DEBT.description": "失去{Gold:diff()}金币，恢复{Heal:diff()}点生命。消耗。",
+
+  "BARBED_BLADE.title": "倒刺刀刃",
+  "BARBED_BLADE.description": "给予{BleedingBuff:diff()}层[gold]流血[/gold]。",
+
+  "TEAR.title": "撕裂",
+  "TEAR.description": "每当你在你的回合失去生命值时, 获得{StrengthPower:diff()}点[gold]力量[/gold]。",
+
+  "FOR_MY_USE.title": "为我所用",
+  "FOR_MY_USE.description": "固有。给予所有敌人{InjuryBuff:diff()}层[gold]重创[/gold]。本场战斗中，敌人被阻止获得格挡时，给予其等量[gold]流血[/gold]。",
+
+  "NECKBOUND_EXECUTION.title": "引颈就戮",
+  "NECKBOUND_EXECUTION.description": "造成{Damage:diff()}点伤害。本回合[gold]流血[/gold]造成的伤害翻倍。",
+
+  "BLOOD_STORM.title": "血风暴",
+  "BLOOD_STORM.description": "对全体敌人造成{Damage:diff()}点伤害，并给予1层[gold]重创[/gold]。对有[gold]流血[/gold]的敌人额外结算一次效果。",
+
+  "HEART_SEIZURE.title": "夺取心脏",
+  "HEART_SEIZURE.description": "给予{InjuryBuff:diff()}层[gold]重创[/gold]。该敌人生命值低于{Threshold:diff()}时直接死亡。",
+
+  "ENDLESS_BLOOD_SEA.title": "无尽血海",
+  "ENDLESS_BLOOD_SEA.description": "给予一名敌人{BleedingBuff:diff()}层[gold]流血[/gold]。若非爪牙敌人因[gold]流血[/gold]死亡，此牌给予的[gold]流血[/gold]层数翻倍（整局游戏生效）。",
+
+  "CRIMSON_CLOAK.title": "绯红披风",
+  "CRIMSON_CLOAK.description": "回合开始时，失去1点生命。当你于回合内失去生命后，获得{Block:diff()}点格挡。",
+
+  "BLOODBATH.title": "浴血",
+  "BLOODBATH.description": "你的回合开始时，失去1点生命。每当你在你的回合内失去生命时，对全体敌人造成{Damage:diff()}点伤害。",
+
+  "FLESH_IS_WEAK.title": "血肉苦弱",
+  "FLESH_IS_WEAK.description": "直到你的下个回合开始，防止敌人对你造成的伤害，改为令你获得等量层[gold]流血[/gold]。",
+
+  "BLOODHOUND.title": "寻血猎犬",
+  "BLOODHOUND.description": "固有。拥有[gold]重创[/gold]的敌人受到攻击伤害后，额外受到一次等量伤害。",
+
+  "STYLE_BREAKTHROUGH.title": "突破",
+  "STYLE_BREAKTHROUGH.description": "移除敌人所有格挡值，造成{CalculatedDamage:diff()}点伤害。若移除的格挡不少于{BlockThreshold:diff()}，造成的伤害翻倍。",
+
+  "STYLE_FEEL_NO_PAIN.title": "无惧疼痛",
+  "STYLE_FEEL_NO_PAIN.description": "每回合第一次消耗牌时，获得{Block:diff()}点格挡。",
+
+  "ACTIONS_LIKE_TIDE.title": "动作如潮",
+  "ACTIONS_LIKE_TIDE.description": "获得{Energy:energyIcons()}，抽{Cards:diff()}张牌。下{Turns:diff()}个回合开始时，各获得{Energy:energyIcons()}并抽{Cards:diff()}张牌。消耗。"
+}

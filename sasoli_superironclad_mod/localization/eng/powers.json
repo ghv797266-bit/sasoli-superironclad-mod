@@ -1,0 +1,9 @@
+{
+  "BLOOD_PAY_POWER.title": "Blood Price",
+  "BLOOD_PAY_POWER.description": "At the end of combat, gain [blue]30[/blue] [gold]Gold[/gold].",
+  "BLOOD_PAY_POWER.smartDescription": "At the end of combat, gain [blue]{Amount}[/blue] [gold]Gold[/gold].",
+  "STYLE_FEEL_NO_PAIN_POWER.title": "Feel No Pain",
+  "STYLE_FEEL_NO_PAIN_POWER.description": "The first time you Exhaust a card each turn, gain this much Block.",
+  "ACTIONS_LIKE_TIDE_POWER.title": "Actions Like Tide",
+  "ACTIONS_LIKE_TIDE_POWER.description": "At the start of each of your next {Amount:diff()} turns, gain 1 Energy and draw 2 cards."
+}

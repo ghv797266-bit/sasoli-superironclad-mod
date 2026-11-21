@@ -1,0 +1,12 @@
+# Godot editor and generated files
+/.godot/
+/.vs/
+/.mono/
+/build/
+/bin/
+/obj/
+/android/
+*.csproj.user
+
+# Godot export settings can contain machine-specific configuration
+/export_presets.cfg
