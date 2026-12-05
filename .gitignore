@@ -10,3 +10,6 @@
 
 # Godot export settings can contain machine-specific configuration
 /export_presets.cfg
+
+# Game assembly supplied by the user's local game installation
+/lib/sts2.dll
