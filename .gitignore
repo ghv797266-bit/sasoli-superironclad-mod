@@ -13,3 +13,6 @@
 
 # Game assembly supplied by the user's local game installation
 /lib/sts2.dll
+
+# Harmony dependency supplied separately
+/lib/0Harmony.dll
