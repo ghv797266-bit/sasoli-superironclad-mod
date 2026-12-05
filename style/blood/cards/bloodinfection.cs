@@ -13,7 +13,7 @@ namespace sasoli_superironclad_mod.cards;
 
 public sealed class BloodInfection : CardModel
 {
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => IsUpgraded ? [] : [CardKeyword.Exhaust];
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
     [
         HoverTipFactory.FromPower<BleedingBuff>(),
@@ -31,8 +31,9 @@ public sealed class BloodInfection : CardModel
             if (bleeding <= 0)
                 continue;
 
-            await PowerCmd.Remove<BleedingBuff>(enemy);
             await PowerCmd.Apply<PoisonPower>(choiceContext, enemy, bleeding, Owner.Creature, this);
         }
     }
+
+    protected override void OnUpgrade() => RemoveKeyword(CardKeyword.Exhaust);
 }

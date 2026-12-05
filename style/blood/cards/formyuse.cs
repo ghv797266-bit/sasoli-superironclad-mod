@@ -15,23 +15,17 @@ using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
 using sasoli_superironclad_mod;
-public sealed class CutVein : CardModel
+public sealed class CrimsonTide : CardModel
 {
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<BleedingBuff>()];
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8m, ValueProp.Move)];
-    public CutVein() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<BleedingBuff>(4m)];
+    public CrimsonTide() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (cardPlay.Target is null) return;
-        int hits = cardPlay.Target.HasPower<BleedingBuff>() ? 2 : 1;
-        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
-            .WithHitCount(hits)
-            .FromCard(this, cardPlay)
-            .Targeting(cardPlay.Target)
-            .Execute(choiceContext);
+        await PowerCmd.Apply<CrimsonTidePower>(choiceContext, Owner.Creature,
+            DynamicVars[nameof(BleedingBuff)].BaseValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars.Damage.UpgradeValueBy(4m);
+    protected override void OnUpgrade() => DynamicVars[nameof(BleedingBuff)].UpgradeValueBy(3m);
 }
-

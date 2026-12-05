@@ -1,0 +1,8 @@
+{
+  "OLD_MEDAL.title": "破旧勋章",
+  "OLD_MEDAL.description": "战斗开始时，获得1枚[gold]战术骰子[/gold]。",
+  "OLD_MEDAL.flavor": "军团曾经的荣耀，如今只剩一枚磨损的勋章。",
+  "GLORY_MEDAL.title": "荣耀勋章",
+  "GLORY_MEDAL.description": "战斗开始时，获得3枚[gold]战术骰子[/gold]。",
+  "GLORY_MEDAL.flavor": "荣耀并未消逝，它只是等待有人再次举起。"
+}

@@ -11,29 +11,30 @@ using sasoli_superironclad_mod;
 
 namespace sasoli_superironclad_mod.cards;
 
-public sealed class ArteryBlock : CardModel
+public sealed class BloodMist : CardModel
 {
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<InjuryBuff>()];
-    protected override IEnumerable<DynamicVar> CanonicalVars =>
-    [
-        new BlockVar(8m, BlockProps.cardUnpowered),
-        new PowerVar<InjuryBuff>(3m)
-    ];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips =>
+        [HoverTipFactory.Static(StaticHoverTip.Block), HoverTipFactory.FromPower<BleedingBuff>()];
 
-    public ArteryBlock() : base(1, CardType.Skill, CardRarity.Common, TargetType.AnyEnemy) { }
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new BlockVar(8m, BlockProps.cardUnpowered), new PowerVar<BleedingBuff>(5m)];
+
+    public BloodMist() : base(1, CardType.Skill, CardRarity.Common, TargetType.AnyEnemy) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         if (cardPlay.Target is null)
             return;
 
-        await PowerCmd.Apply<InjuryBuff>(choiceContext, cardPlay.Target,
-            DynamicVars["InjuryBuff"].BaseValue, Owner.Creature, this);
-        await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block.BaseValue, BlockProps.cardUnpowered, cardPlay);
+        await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block.BaseValue,
+            BlockProps.cardUnpowered, cardPlay);
+        await PowerCmd.Apply<BleedingBuff>(choiceContext, cardPlay.Target,
+            DynamicVars[nameof(BleedingBuff)].BaseValue, Owner.Creature, this);
     }
 
     protected override void OnUpgrade()
     {
         DynamicVars.Block.UpgradeValueBy(3m);
+        DynamicVars[nameof(BleedingBuff)].UpgradeValueBy(3m);
     }
 }

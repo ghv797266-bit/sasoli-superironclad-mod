@@ -17,17 +17,25 @@ using MegaCrit.Sts2.Core.ValueProps;
 using sasoli_superironclad_mod;
 public sealed class BarbedBlade : CardModel
 {
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<BleedingBuff>()];
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<BleedingBuff>(20m)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips =>
+        [HoverTipFactory.FromPower<WeakPower>(), HoverTipFactory.FromPower<BleedingBuff>()];
+    protected override IEnumerable<DynamicVar> CanonicalVars =>
+        [new PowerVar<WeakPower>(1m), new PowerVar<BleedingBuff>(20m)];
     public BarbedBlade() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.AnyEnemy) { }
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         if (cardPlay.Target is null) return;
+        await PowerCmd.Apply<WeakPower>(choiceContext, cardPlay.Target,
+            DynamicVars.Weak.BaseValue, Owner.Creature, this);
         await PowerCmd.Apply<BleedingBuff>(choiceContext, cardPlay.Target,
             DynamicVars[nameof(BleedingBuff)].BaseValue, Owner.Creature, this);
     }
 
-    protected override void OnUpgrade() => DynamicVars[nameof(BleedingBuff)].UpgradeValueBy(8m);
+    protected override void OnUpgrade()
+    {
+        DynamicVars.Weak.UpgradeValueBy(1m);
+        DynamicVars[nameof(BleedingBuff)].UpgradeValueBy(8m);
+    }
 }
 

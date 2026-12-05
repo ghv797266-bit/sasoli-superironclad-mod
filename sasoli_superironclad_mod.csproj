@@ -27,4 +27,7 @@
 	    <HintPath>..\mods\lib\sts2.dll</HintPath>
 	  </Reference>
 	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="style\common\" />
+	</ItemGroup>
 </Project>

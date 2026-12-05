@@ -28,7 +28,6 @@ public sealed class BloodPayPower : PowerModel
         return Task.CompletedTask;
     }
 }
-
 public sealed class DesperateReplayPower : PowerModel
 {
     public override PowerType Type => PowerType.Buff;
@@ -49,10 +48,19 @@ public sealed class DesperateReplayPower : PowerModel
     }
 }
 
-public sealed class ForMyUsePower : PowerModel
+public sealed class CrimsonTidePower : PowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;
+
+    public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, MegaCrit.Sts2.Core.Entities.Players.Player player)
+    {
+        if (player.Creature != Owner)
+            return;
+
+        await PowerCmd.Apply<BleedingBuff>(choiceContext, Owner.CombatState.HittableEnemies,
+            Amount, Owner, null);
+    }
 }
 
 public sealed class CrimsonCloakPower : PowerModel
@@ -158,18 +166,6 @@ public sealed class NeckboundExecutionPower : PowerModel
     }
 }
 
-public sealed class HeartSeizurePower : PowerModel
-{
-    public override PowerType Type => PowerType.Debuff;
-    public override PowerStackType StackType => PowerStackType.Single;
-
-    public override async Task AfterDamageReceived(PlayerChoiceContext choiceContext, Creature target, DamageResult result,
-        ValueProp props, Creature? dealer, CardModel? cardSource)
-    {
-        if (target == Owner && !Owner.IsDead && Owner.CurrentHp < Amount)
-            await CreatureCmd.Kill(Owner);
-    }
-}
 
 public sealed class EndlessBloodSeaPower : PowerModel
 {
@@ -231,32 +227,5 @@ public sealed class FleshIsWeakPower : PowerModel
         await PowerCmd.Apply<BleedingBuff>(choiceContext, Owner,
             (int)System.Math.Ceiling((double)unblockedDamage), dealer, cardSource);
         await PowerCmd.Apply<BufferPower>(choiceContext, Owner, 1m, Owner, cardSource);
-    }
-}
-
-[HarmonyPatch(typeof(CreatureCmd), nameof(CreatureCmd.GainBlock), new[] { typeof(Creature), typeof(decimal), typeof(ValueProp), typeof(CardPlay), typeof(bool) })]
-internal static class ForMyUseBlockPatch
-{
-    private static bool Prefix(Creature creature, decimal amount, ValueProp props, CardPlay? cardPlay, bool fast, ref Task<decimal> __result)
-    {
-        if (creature.IsPlayer || amount <= 0m || creature.CombatState is not { } combatState)
-            return true;
-
-        ForMyUsePower? power = combatState.PlayerCreatures
-            .Select(playerCreature => playerCreature.GetPower<ForMyUsePower>())
-            .FirstOrDefault(candidate => candidate is not null);
-        if (power is null)
-            return true;
-
-        __result = ConvertPreventedBlockToBleeding(power, creature, amount, cardPlay);
-        return false;
-    }
-
-    private static async Task<decimal> ConvertPreventedBlockToBleeding(
-        ForMyUsePower power, Creature creature, decimal amount, CardPlay? cardPlay)
-    {
-        await PowerCmd.Apply<BleedingBuff>(new BlockingPlayerChoiceContext(), creature,
-            amount, power.Owner, cardPlay?.Card);
-        return 0m;
     }
 }

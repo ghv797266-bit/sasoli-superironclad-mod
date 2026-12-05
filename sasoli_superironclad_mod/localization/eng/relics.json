@@ -1,0 +1,8 @@
+{
+  "OLD_MEDAL.title": "Worn Medal",
+  "OLD_MEDAL.description": "At the start of combat, gain 1 [gold]Tactical Die[/gold].",
+  "OLD_MEDAL.flavor": "A worn medal, all that remains of the legion's former glory.",
+  "GLORY_MEDAL.title": "Medal of Glory",
+  "GLORY_MEDAL.description": "At the start of combat, gain 3 [gold]Tactical Dice[/gold].",
+  "GLORY_MEDAL.flavor": "Glory has not faded. It waits for someone to raise it again."
+}

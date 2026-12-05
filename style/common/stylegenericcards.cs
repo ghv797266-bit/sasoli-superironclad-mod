@@ -82,7 +82,7 @@ public sealed class ActionsLikeTide : CardModel
     [
         new EnergyVar(1),
         new CardsVar(2),
-        new DynamicVar("Turns", 1m)
+        new DynamicVar("Turns", 0m)
     ];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
@@ -93,8 +93,11 @@ public sealed class ActionsLikeTide : CardModel
     {
         await PlayerCmd.GainEnergy(DynamicVars.Energy.IntValue, Owner);
         await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue, Owner);
-        await PowerCmd.Apply<ActionsLikeTidePower>(choiceContext, Owner.Creature,
-            DynamicVars["Turns"].BaseValue, Owner.Creature, this);
+        if (DynamicVars["Turns"].BaseValue > 0m)
+        {
+            await PowerCmd.Apply<ActionsLikeTidePower>(choiceContext, Owner.Creature,
+                DynamicVars["Turns"].BaseValue, Owner.Creature, this);
+        }
     }
 
     protected override void OnUpgrade() => DynamicVars["Turns"].UpgradeValueBy(1m);
